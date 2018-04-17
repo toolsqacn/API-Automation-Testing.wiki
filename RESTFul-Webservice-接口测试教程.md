@@ -59,9 +59,11 @@ Rest-Assured库提供了验证从服器收到的HTTP响应的功能。例如我�
 
 第二季：API测试精通
 
-主场地址：[吐司 QA](http://toolsqa.cn/details/HyV9NJQnz.html)
-网站二维码：
-![吐司 QA](https://upload-images.jianshu.io/upload_images/8033741-8bb07bb7ea573b37.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+***
 
-相关微信公众号：
-![时牧社区](https://upload-images.jianshu.io/upload_images/8033741-f9223c4fe1ff6d3c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+* **主场地址：**[吐司 QA](http://toolsqa.cn/details/HyV9NJQnz.html)
+* **网站二维码**：
+* ![吐司 QA](https://upload-images.jianshu.io/upload_images/8033741-8bb07bb7ea573b37.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+* **相关微信公众号：**
+* ![时牧社区](https://upload-images.jianshu.io/upload_images/8033741-f9223c4fe1ff6d3c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
